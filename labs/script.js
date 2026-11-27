@@ -1,5 +1,44 @@
 const gridData = [
     {
+	imageSrc: "./images/inv_obeyi.png",
+    title: "ObeyI",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: DFIR - Memory & WSL",
+      "OS: Windows",
+      "Difficulty: Hard",
+    ],
+	publishedDate: "27 Nov 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/obeyi-c6e620e678",
+    isVIP: false,
+  },{
+	imageSrc: "./images/inv_miragekitten.png",
+    title: "Mirage Kitten",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: Threat Intel",
+      "OS: Windows",
+      "Difficulty: Easy",
+    ],
+	publishedDate: "13 Nov 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/mirage-kitten-441425e2b2",
+    isVIP: false,
+  },{
+	imageSrc: "./images/inv_stomping.png",
+    title: "Stomping",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: Malware Analysis",
+      "OS: Windows",
+      "Difficulty: Medium",
+    ],
+	publishedDate: "30 Oct 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/stomping-2fda346064",
+    isVIP: false,
+  },{
 	imageSrc: "./images/inv_shortlisted.png",
     title: "Shortlisted",
     details: [
