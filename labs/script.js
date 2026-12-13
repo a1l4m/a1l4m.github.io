@@ -1,5 +1,31 @@
 const gridData = [
     {
+	imageSrc: "./images/inv_issbleed.png",
+    title: "ISS Bleed",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: DFIR - Disk",
+      "OS: Windows",
+      "Difficulty: Medium",
+    ],
+	publishedDate: "11 Dec 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/iis-bleed-4395a91459",
+    isVIP: false,
+  },{
+	imageSrc: "./images/inv_specialdelivery.png",
+    title: "Special Delivery",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: DFIR - Disk",
+      "OS: Linux",
+      "Difficulty: Easy",
+    ],
+	publishedDate: "11 Dec 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/special-delivery-41f53d9f11",
+    isVIP: false,
+  },{
 	imageSrc: "./images/inv_obeyi.png",
     title: "ObeyI",
     details: [
