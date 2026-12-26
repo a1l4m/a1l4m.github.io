@@ -1,7 +1,20 @@
 const gridData = [
     {
+	imageSrc: "./images/inv_vicelure.png",
+    title: "ViceLure",
+    details: [
+      "Published On: BlueTeamLabs",
+      "Type: Malware Analysis",
+      "OS: Windows",
+      "Difficulty: Insane",
+    ],
+	publishedDate: "25 Dec 2026",
+    buttonText: "Try The Lab",
+    buttonLink: "https://blueteamlabs.online/home/investigation/vicelure-44c8ceef25",
+    isVIP: false,
+  },{
 	imageSrc: "./images/inv_issbleed.png",
-    title: "ISS Bleed",
+    title: "IIS Bleed",
     details: [
       "Published On: BlueTeamLabs",
       "Type: DFIR - Disk",
