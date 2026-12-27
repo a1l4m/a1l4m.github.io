@@ -94,27 +94,8 @@ a.post:hover>.pic img{transform:scale(1.07)}
 .post p{color:var(--soft);margin-top:14px}
 .post .meta{margin-top:auto;padding-top:22px;color:var(--ink);font-size:15px;font-weight:500}
 
-/* about tiles */
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .tile{background:var(--card);border-radius:var(--r);padding:clamp(22px,2.2vw,32px);box-shadow:inset 0 0 0 1px var(--line)}
 .tile h3{font-size:18px;letter-spacing:-.02em;font-weight:600}
-.tile.me{padding:0;grid-row:span 2;min-height:440px;background:url(portrait.webp) 45% 25%/cover}
-.tile.bio{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
-.tile.bio p{font-size:clamp(17px,1.35vw,19.5px);line-height:1.6;color:#d3d8e3}
-.tile.num{display:flex;flex-direction:column;justify-content:space-between;background:var(--ice);color:#06141d;text-decoration:none;min-height:200px;transition:background .15s}
-.tile.num:hover{background:#fff}
-.tile.num b{font-size:clamp(80px,9vw,136px);font-weight:600;letter-spacing:-.07em;line-height:.8}
-.tile.num span{font-weight:600;font-size:18px}
-.tile.wide{grid-column:span 2;display:flex;flex-direction:column}
-.wide .bars{flex:1;display:flex;flex-direction:column;justify-content:space-around}
-.bars{list-style:none;margin:16px 0 0;padding:0}
-.bars a{display:grid;grid-template-columns:136px minmax(0,1fr) 28px;align-items:center;gap:12px;min-height:44px;text-decoration:none;font-size:15px;color:var(--soft)}
-.bars a:hover{color:var(--ink)}
-.bars i{height:10px;border-radius:9px;background:#ffffff14;overflow:hidden}
-.bars i::before{content:"";display:block;height:100%;width:var(--w);border-radius:inherit;background:var(--c,var(--ice))}
-.bars b{text-align:right;color:var(--ink);font-weight:600}
-.slim .bars a{grid-template-columns:minmax(0,1fr) auto}
-.slim .bars i{display:none}
 
 /* footer */
 .end{padding:26px var(--pad);border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
@@ -265,8 +246,7 @@ h2{font-size:24px;letter-spacing:-.03em}
 .pic{border-radius:12px}.vip{font-size:11px;padding:5px 8px;bottom:8px;right:8px}
 .posts{gap:16px}.post{border-radius:16px;flex-direction:row;align-items:stretch}.post .pic{flex:0 0 40%;aspect-ratio:auto;min-height:190px}.post .pic img{position:absolute;inset:0}.post .pic::after{background:none!important}
 .post .in{padding:20px 22px}.post h3{font-size:19px;line-height:1.25;letter-spacing:-.025em}.post p{font-size:14px;margin-top:8px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.post .meta{font-size:13px;padding-top:12px}
-.tiles{gap:14px}.tile{border-radius:16px;padding:20px}.tile h3{font-size:15px}.tile.me{min-height:300px}.tile.bio p{font-size:15px;line-height:1.6}.tile.num{min-height:120px}.tile.num b{font-size:60px}.tile.num span{font-size:14px}
-.bars{margin-top:8px}.bars a{min-height:30px;font-size:13.5px}.bars i{height:7px}
+.tile{border-radius:16px;padding:20px}.tile h3{font-size:15px}
 .title{padding:104px var(--pad) 22px}.title h1,.title.slim-title h1{font-size:44px;letter-spacing:-.045em;line-height:1}.title p{font-size:16px;margin-top:10px}
 .fields input,.fields select{height:42px;font-size:14px;border-radius:11px;padding:0 13px}.fields{gap:8px}
 .chips{gap:6px}.chips span{min-height:34px;padding:0 13px;font-size:13.5px}.chips small{font-size:12px}
@@ -297,6 +277,14 @@ h2{font-size:24px;letter-spacing:-.03em}
 .over .chips span{background:none;box-shadow:none;color:var(--soft)}
 .over .chips label:hover input:not(:checked)+span{background:#ffffff0f;color:var(--ink)}
 .over .chips :checked+span{background:#ffffff1c;color:#fff}.over .chips :checked+span small{color:var(--ice)}
+.sums{display:grid;grid-template-columns:1.95fr 1fr;gap:16px;margin-top:16px}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 18px 10px}
+.sum h2{font-size:15px;letter-spacing:-.01em}
+.split{display:flex;gap:3px;height:9px;margin:11px 0 5px}.split i{flex:1 1 0;min-width:5px;border-radius:3px;background:var(--c)}
+.sum ul{list-style:none;margin:0 -7px;padding:0;display:flex;flex-wrap:wrap}
+.sum button{display:flex;align-items:center;gap:7px;min-height:30px;padding:0 7px;border:0;border-radius:8px;background:none;font-size:13.5px;color:var(--soft)}
+.sum button::before{content:"";width:8px;height:8px;border-radius:3px;background:var(--c)}.sum button:hover{color:var(--ink);background:#ffffff0f}.sum b{color:var(--ink);font-weight:600}
+.k0{--c:#74cdff}.k1{--c:#4a86f0}.k2{--c:#a394ff}.k3{--c:#5fdcd3}.k4{--c:#d9c8ff}.k5{--c:#8a93a8}
 .over .tally{margin-top:8px}.over .tally+#labs .yr:first-child{margin-top:0}
 .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:16px}
 .lab{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;padding-bottom:14px;transition:border-color .2s}
@@ -316,15 +304,6 @@ h2{font-size:24px;letter-spacing:-.03em}
 .read{grid-template-columns:minmax(0,700px) 220px;gap:64px}.toc{font-size:14px}.toc a{padding:5px 0}
 .prose{font-size:16px}.prose h2{font-size:27px}.prose h3{font-size:21px}.prose h4,.prose h5{font-size:17px}.admonition{font-size:15.5px}
 /* about: details from the CV */
-.tile.bio{justify-content:center}.tile.bio p+p{margin-top:12px}.tile.bio a{color:var(--ice);text-underline-offset:3px}
-.tile.full{grid-column:1/-1}
-.jobs,.wins{list-style:none;margin:12px 0 0;padding:0;font-size:14.5px}
-.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
-.jobs li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;line-height:1.45}
-.jobs span{font-size:13.5px;line-height:1.55;color:var(--soft)}.jobs b,.wins b{font-weight:600}
-.jobs p,.tile.wide>p{font-size:14px;line-height:1.5;color:var(--soft);margin-top:3px}
-.tile.wide .tags{margin-top:14px}.next{margin-top:22px}
-.wins li{display:flex;gap:12px;padding:5px 0}.wins b{flex:0 0 32px;color:var(--ice)}
 .end{padding-block:16px;font-size:14px}.find input{height:54px;font-size:16px}
 
 /* research: a wall of screenshots behind the title, posts as cards over its edge */
@@ -339,17 +318,36 @@ h2{font-size:24px;letter-spacing:-.03em}
 .sheets h2{font-size:21px;line-height:1.25;letter-spacing:-.03em;text-wrap:pretty}.sheets p{color:var(--soft);font-size:14.5px;margin-top:8px}
 .sheets .go{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;font-size:14px;color:var(--soft)}.sheets .go b{color:var(--ice);font-weight:500}
 
+/* about: short card on the home page, full page in about/ */
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin:-4px 0 12px}.cats a{display:inline-flex;gap:6px;align-items:center;min-height:32px;padding:0 10px;border-radius:99px;background:var(--card);border:1px solid var(--line);text-decoration:none;font-size:13px;color:var(--soft)}.cats a:hover{color:var(--ink);border-color:#ffffff40}.cats b{color:var(--ice);font-weight:500}
+.hi{display:grid;grid-template-columns:132px minmax(0,1fr) auto;gap:26px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 26px 18px 18px}
+.face{border-radius:12px;aspect-ratio:1;background:url(portrait.webp) 45% 25%/cover}
+.hi h2{font-size:21px}.hi p{color:#d3d8e3;margin-top:6px;max-width:44em}.hi .now{color:var(--soft);font-size:14px}
+.cv{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start}
+.cv>div{display:grid;gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.box>h2{font-size:17px;letter-spacing:-.02em;margin-bottom:14px}
+.jobs,.wins{list-style:none;margin:0;padding:0;font-size:14.5px}
+.jobs li{display:grid;line-height:1.45;grid-template-columns:164px minmax(0,1fr);gap:0;padding-bottom:22px}
+.jobs li:last-child{padding-bottom:0}
+.jobs li>div{position:relative;padding-left:26px}
+.jobs li>div::before{content:"";position:absolute;left:0;top:6px;width:9px;height:9px;border-radius:9px;background:#4a5162}
+.jobs li:nth-child(-n+2)>div::before{background:var(--ice)}
+.jobs li:not(:last-child)>div::after{content:"";position:absolute;left:4px;top:20px;bottom:-24px;width:1px;background:var(--line)}
+.jobs b{font-size:15.5px}.jobs span{font-size:13.5px;line-height:1.7;color:var(--soft)}.wins li{display:flex;gap:12px;padding:5px 0}.wins b{flex:0 0 32px;color:var(--ice)}.box .tags{margin:0}
+.box p{color:var(--soft);font-size:14px;line-height:1.5;margin-top:3px}.box b{font-weight:600}
+.who{display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 30px 18px 18px;margin-bottom:16px}
+.who p{font-size:16px;line-height:1.65;color:#d3d8e3}.who p+p{margin-top:12px}.who a{color:var(--ice)}
+
 @media(max-width:1000px){
   .home2{grid-template-columns:minmax(0,1fr)}.home2 .posts{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .tile.bio{grid-row:auto;order:1}.tile.wide,.tile.full{order:2}.tile.me{grid-row:span 2}
   .fields{grid-template-columns:repeat(4,minmax(0,1fr))}.fields :first-child{grid-column:1/-1}
   .read{grid-template-columns:minmax(0,700px)}.toc{order:0}.toc>div{position:static;max-height:none;background:var(--card);border-radius:16px;padding:4px 18px}
   .toc details[open]{padding-bottom:12px}
 }
 /* fingers need bigger targets than a mouse, and phones zoom into fields under 16px */
 @media(max-width:640px),(pointer:coarse){
-  .nav a,.nav button,.chips span,.more,.case .back,.art .back,.bars a,.tally{min-height:44px}
+  .nav a,.nav button,.chips span,.more,.case .back,.art .back,.tally{min-height:44px}
   .fields input,.fields select{height:46px;font-size:16px}
 }
 @media(max-width:640px){
@@ -365,16 +363,15 @@ h2{font-size:24px;letter-spacing:-.03em}
   .case{gap:20px}.case .pic{order:-1}.case h1{font-size:clamp(34px,10vw,44px)}
   .facts{grid-template-columns:1fr 1fr}
   .title h1,.title.slim-title h1{font-size:40px}.art h1{font-size:32px}
-  .tiles{gap:12px}
-  .tile.full{order:2}.jobs{grid-template-columns:minmax(0,1fr)}.jobs li{grid-template-columns:minmax(0,1fr);gap:2px}.tile .tags a{display:inline-block;padding:5px 0}
-  .tile.wide,.tile.bio{grid-column:1/-1}
-  .tile.me{min-height:0}.tile.bio{order:1}.tile.wide{order:2}
-  .slim .bars a{font-size:13.5px}.tile.slim{padding:16px}
-  .bars a{grid-template-columns:122px minmax(0,1fr) 24px}
+  .tile .tags a,.box .tags a{display:inline-block;padding:5px 0}
   .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
   #labs .lab h3{font-size:18px}#labs .lab p{font-size:15px}
   .cover img{aspect-ratio:16/9}
 }
+@media(max-width:1000px){.sums{grid-template-columns:minmax(0,1fr);gap:12px}.cv{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.hi{grid-template-columns:72px minmax(0,1fr);gap:16px;padding:16px}.hi .btn{grid-column:1/-1;justify-content:center}.who{grid-template-columns:minmax(0,1fr);padding:16px}.who .face{aspect-ratio:16/11}.box{padding:18px}.jobs li{grid-template-columns:minmax(0,1fr)}.jobs li>span{padding-left:26px}.jobs li>div::after{bottom:-44px}}
+@media(max-width:640px),(pointer:coarse){.sum button{min-height:34px}.cats a{min-height:40px}}
+@media(max-width:374px){.nav a,.nav button{padding:0 7px;font-size:13px}.nav .brand{font-size:14px}.nav svg{flex:none}}
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}.wall div{animation:none}*{transition:none!important}
   @view-transition{navigation:none}

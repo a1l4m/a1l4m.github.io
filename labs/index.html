@@ -36,6 +36,7 @@
     <a class="brand" href="../index.html">a1l4m</a>
     <a href="../labs/index.html" aria-current="page">Labs</a>
     <a href="../research/index.html">Research</a>
+    <a href="../about/index.html">About</a>
     <a href="https://a1l4m.medium.com" target="_blank" rel="noopener">Blog</a>
     <button id="open-find" type="button" aria-label="Search labs and research"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button>
 </nav>
@@ -52,6 +53,10 @@
         <div class="fields"><input id="f-q" name="q" type="search" placeholder="Search labs" aria-label="Search labs"><select id="f-platform" name="platform" aria-label="Platform"><option value="">Platform</option></select><select id="f-evidence" name="evidence" aria-label="Evidence"><option value="">Evidence</option></select><select id="f-os" name="os" aria-label="System"><option value="">System</option></select><select id="f-level" name="level" aria-label="Difficulty"><option value="">Difficulty</option></select></div>
         <div class="chips" id="chips" role="radiogroup" aria-label="Category"></div>
     </form>
+    <div class="sums">
+        <section class="sum"><h2>What the labs cover</h2><div id="covers"></div></section>
+        <section class="sum"><h2>How hard they are</h2><div id="levels"></div></section>
+    </div>
     <div class="tally"><span id="count" role="status"></span><button id="clear" type="button" hidden>Clear filters</button></div>
     <div id="labs"></div>
     <noscript><p>The lab list needs JavaScript to load.</p></noscript>

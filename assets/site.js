@@ -116,25 +116,33 @@
     $('.pic', a).style.viewTransitionName = 'cover';
   });
 
-  // About: each bar opens the labs page with that filter on.
-  const bars = (id, name, n, keys) => {
-    const el = $(id), top = Math.max(...Object.values(n));
-    if (el) el.innerHTML = keys.filter(k => n[k]).map(k => `<li><a class="${name === 'level' ? esc(k) : ''}" href="${root}labs/index.html?${name}=${encodeURIComponent(k)}"><span>${esc(k)}</span><i style="--w:${n[k] / top * 100}%"></i><b>${n[k]}</b></a></li>`).join('');
-  };
   const byType = count(l => l.category), byPlace = count(l => l.platform);
-  bars('#levels', 'level', count(l => l.level), LEVELS);
-  bars('#types', 'type', byType, Object.keys(byType).sort((a, b) => byType[b] - byType[a]));
-  bars('#places', 'platform', byPlace, Object.keys(byPlace).sort((a, b) => byPlace[b] - byPlace[a]));
+  const types = Object.keys(byType).sort((a, b) => byType[b] - byType[a]);
+  // Home: each category opens the labs page with that filter on.
+  if ($('#cats')) $('#cats').innerHTML = types.map(t => `<a href="labs/index.html?type=${encodeURIComponent(t)}">${esc(t)} <b>${byType[t]}</b></a>`).join('');
 
   const form = $('#filters');
   if (form) {
-    $('#chips').innerHTML = [['', 'All labs', labs.length], ...Object.keys(byType).sort((a, b) => byType[b] - byType[a]).map(t => [t, t, byType[t]])]
+    $('#chips').innerHTML = [['', 'All labs', labs.length], ...types.map(t => [t, t, byType[t]])]
       .map(([v, t, n], i) => `<label><input type="radio" name="type" value="${v}"${i ? '' : ' checked'}><span>${t} <small>${n}</small></span></label>`).join('');
     const fill = (name, list) => list.forEach(v => form[name].add(new Option(v, v)));
     fill('platform', Object.keys(byPlace));
     fill('evidence', EVIDENCE.map(t => t[0]).filter(t => labs.some(l => l.kinds.includes(t))));
     fill('os', [...new Set(labs.map(l => l.os))].sort());
     fill('level', LEVELS.filter(v => labs.some(l => l.level === v)));
+
+    // Summary of all labs. Each name under a bar sets that filter.
+    const byLevel = count(l => l.level);
+    const sum = (id, name, n, keys, cls) => {
+      $(id).innerHTML = `<div class="split" aria-hidden="true">${keys.map((k, i) => `<i class="${cls(k, i)}" style="flex-grow:${n[k]}"></i>`).join('')}</div>
+        <ul>${keys.map((k, i) => `<li><button type="button" class="${cls(k, i)}" value="${esc(k)}">${esc(k)} <b>${n[k]}</b></button></li>`).join('')}</ul>`;
+      $(id).addEventListener('click', e => {
+        const b = e.target.closest('button');
+        if (b) { form[name].value = b.value; show(); }
+      });
+    };
+    sum('#covers', 'type', byType, types, (k, i) => 'k' + i % 6);
+    sum('#levels', 'level', byLevel, LEVELS.filter(k => byLevel[k]), k => esc(k));
 
     // Filters live in the address, so a filtered view can be linked to.
     const start = new URLSearchParams(location.search);
