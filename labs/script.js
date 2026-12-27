@@ -1,3 +1,7 @@
+// Your labs. To add one, paste a new { ... } block at the top, same fields as before.
+// The home page, the timeline, the counts and the filters all update from this list.
+// imageSrc points at the cover in labs/images. A smaller copy in labs/images/thumbs
+// (same name, .webp) is used when it exists; otherwise the cover itself is shown.
 const gridData = [
     {
 	imageSrc: "./images/inv_vicelure.png",
@@ -561,7 +565,7 @@ const gridData = [
     isVIP: true,
   },{
     imageSrc: "./images/ConfluenceRCE.png",
-    title: "ConflueneceRCE",
+    title: "ConfluenceRCE",
     details: [
       "Published On: CyberDefenders",
       "Type: DFIR - Disk",
@@ -576,114 +580,3 @@ const gridData = [
 
   // Add more items here if needed
 ];
-
-const gridContainer = document.querySelector(".girgis-grid");
-const prevPageBtn = document.getElementById("prevPage");
-const nextPageBtn = document.getElementById("nextPage");
-const currentPageIndicator = document.getElementById("currentPage");
-
-let currentPage = 1;
-const itemsPerPage = 6;
-
-function renderGridItems(page) {
-  gridContainer.innerHTML = ""; // Clear existing grid items
-
-  const startIndex = (page - 1) * itemsPerPage;
-  const endIndex = startIndex + itemsPerPage;
-
-  gridData.slice(startIndex, endIndex).forEach((item) => {
-    const card = document.createElement("a");
-    card.setAttribute("href", item.buttonLink);
-    card.setAttribute("target", "_blank");
-    card.classList.add("girgis-card");
-
-    if (item.isVIP) {
-      card.classList.add("vip");
-    }
-
-    const image = document.createElement("img");
-    image.setAttribute("src", item.imageSrc);
-    image.setAttribute("alt", "");
-
-    const title = document.createElement("h6");
-    title.textContent = item.title;
-
-    const detailsList = document.createElement("ul");
-    item.details.forEach((detail) => {
-      const listItem = document.createElement("li");
-      listItem.textContent = detail;
-      if (detail.includes("Difficulty:")) {
-        const detailParts = detail.split(":");
-        const difficultyLevel = detailParts[1].trim();
-        listItem.innerHTML = `${detailParts[0]}: <span class="${getDifficultyClass(difficultyLevel)}">${difficultyLevel}</span>`;
-      } else {
-        listItem.textContent = detail;
-      }
-      detailsList.appendChild(listItem);
-    });
-
-    // Add the publish date to the details list
-    const dateListItem = document.createElement("li");
-    dateListItem.textContent = `Released on: ${item.publishedDate}`;
-    dateListItem.classList.add("published-date"); // Add a class for styling
-    detailsList.appendChild(dateListItem);
-
-    const button = document.createElement("button");
-    button.textContent = item.buttonText;
-
-    card.appendChild(image);
-    card.appendChild(title);
-    card.appendChild(detailsList);
-    card.appendChild(button);
-
-    gridContainer.appendChild(card);
-  });
-
-  currentPageIndicator.textContent = `Page ${currentPage}`;
-}
-
-
-function getDifficultyClass(difficulty) {
-  switch (difficulty) {
-    case 'Easy':
-      return 'difficulty-easy';
-    case 'Medium':
-      return 'difficulty-medium';
-    case 'Hard':
-      return 'difficulty-hard';
-    case 'Beginner':
-      return 'difficulty-beginner';
-	case 'Insane':
-      return 'difficulty-insane';  
-    default:
-      return '';
-  }
-}
-prevPageBtn.addEventListener("click", () => {
-  if (currentPage > 1) {
-    currentPage--;
-    renderGridItems(currentPage);
-  }
-});
-
-nextPageBtn.addEventListener("click", () => {
-  const totalPages = Math.ceil(gridData.length / itemsPerPage);
-  if (currentPage < totalPages) {
-    currentPage++;
-    renderGridItems(currentPage);
-  }
-});
-
-renderGridItems(currentPage);
-
-
-
-
-
-
-
-
-
-
-
-

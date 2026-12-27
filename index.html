@@ -1,16 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta property="og:title" content="Khaled Allam | Cybersecurity Engineer & DFIR Specialist" />
-    <meta property="og:description" content="Cybersecurity Engineer specializing in Digital Forensics and Incident Response (DFIR). I create DFIR labs and challenges for platforms like BTLO, HTB, and CyberDefenders, focusing on cutting-edge cybersecurity threats and solutions." />
-    <meta property="og:url" content="https://a1l4m.github.io/index.html" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Khaled Allam (a1l4m), DFIR labs and research</title>
+    <meta name="description" content="Cybersecurity Engineer specializing in Digital Forensics and Incident Response (DFIR). I create DFIR labs and challenges for platforms like BTLO, HTB, and CyberDefenders, focusing on cutting-edge cybersecurity threats and solutions.">
+    <link rel="canonical" href="https://a1l4m.github.io/">
+    <meta property="og:title" content="Khaled Allam | Cybersecurity Engineer &amp; DFIR Specialist">
+    <meta property="og:description" content="Cybersecurity Engineer specializing in Digital Forensics and Incident Response (DFIR). I create DFIR labs and challenges for platforms like BTLO, HTB, and CyberDefenders, focusing on cutting-edge cybersecurity threats and solutions.">
+    <meta property="og:url" content="https://a1l4m.github.io/">
     <meta property="og:image" content="https://a1l4m.github.io/labs/images/mainthumbnail.png">
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="627" />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="https://a1l4m.github.io/favicon.ico" type="image/x-icon">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.ico">
+    <link rel="preload" href="assets/fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="theme-color" content="#08090c">
+    <link rel="stylesheet" href="assets/site.css">
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-DNJN1PF3CS"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -21,179 +26,80 @@
 
         gtag('config', 'G-PK6NYWT73S');
     </script>
-    <title>a1l4m</title>
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> <!-- Added Font Awesome -->
-    <link rel="stylesheet" href="style.css" />
-    <link rel="stylesheet" href="normalize.css" />
-    <style>
-        /* General Styles */
-        body, h1 {
-            font-family: "Roboto", Arial, sans-serif; /* Use the same font as your site */
-		    background-color: #1d1e20;
-		    color: #dadadb;
-            margin: 0;
-            padding: 0;
-        }
-
-        h1 {
-            letter-spacing: 2px; /* Reduced letter spacing for a cleaner look */
-            color: #FFA500; /* Bright orange to match the theme */
-            margin-bottom: 10px;
-        }
-	.titleme{
-	   color: #dcdcdc;
-	   font-size: 25px;
-	}
-
-        /* Navbar Styles */
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            height: 50px;
-            padding: 10px 20px;
-
-        }
-        .navbar .left, .navbar .right {
-            flex: 1;
-            display: flex;
-            justify-content: center;
-        }
-        .navbar .center {
-            flex: 0.5;
-            text-align: center;
-        }
-        .navbar a {
-            color: #dcdcdc; /* Off-white color */
-            text-decoration: none;
-            font-size: 22px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: color 0.3s;
-        }
-        .navbar a:hover {
-            color: #ffffff; /* Bright white on hover */
-        }
-        .navbar .right a {
-            margin-left: 40px; /* Adds space between MyLabs and Blog */
-        }
-
-.navbar .left a {
-    background-color: #4D3C2E; /* Dark brown color */
-    color: #FFA500; /* Bright orange color */
-    padding: 5px 10px;
-    border-radius: 5px;
-    font-family: monospace; /* Similar font */
-    font-size: 24px;
-    font-weight: 600; /* Slightly bold to match the Premium style */
-    transition: background-color 0.3s, color 0.3s;
-}
-
-.navbar .left a:hover {
-    background-color: #5B4736; /* Slightly lighter dark brown on hover */
-    color: #FF8C00; /* Brighter orange on hover */
-}
-
-        /* Main Content */
-        .main-content {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            min-height: calc(100vh - 120px); /* Adjust for navbar and footer */
-            padding: 20px;
-            text-align: center;
-        }
-
-        /* Profile Picture */
-        .profile-picture-wrapper {
-		    width: 160px;
-		    height: 160px;
-		    margin: 0 auto 16px;
-		    border-radius: 50%;
-		    overflow: hidden;
-		}
-		
-		.profile-picture {
-		    width: 160px;
-		    height: 160px;
-		    margin: 0 auto 16px;
-		    border-radius: 50%;
-		    background: url('./Main.png') center 15% / cover no-repeat;
-		}
-
-        .main-content h1 {
-            margin: 0;
-        }
-
-        .main-content p {
-            color: #dcdcdc;
-            max-width: 800px;
-            margin: 20px 0;
-            font-size: 18px;
-        }
-
-        /* Social Icons */
-        .social-icons {
-            margin-top: 20px;
-        }
-
-        .social-icons a {
-            color: #dcdcdc; /* Match text color */
-            font-size: 24px;
-            margin: 0 10px;
-            transition: color 0.3s;
-        }
-
-        .social-icons a:hover {
-            color: #FFA500; /* Bright orange on hover */
-        }
-
-    </style>
 </head>
-<body>
-
-<div class="navbar-container">
-    <!-- Navbar -->
-		<nav class="navbar">
-			<div class="left">
-				<a href="/index.html">a1l4m</a>
-			</div>
-			<div class="center"></div>
-			<div class="right">
-				<a href="/research/index.html">Research</a>
-				<a href="/labs/index.html">Labs</a>
-				<a href="https://a1l4m.medium.com" target="_blank">Blog</a>
-			</div>
-		</nav>
-</div>
-
-<!-- Main Content -->
-<div class="main-content">
-    <div class="profile-picture-wrapper">
-        <div class="profile-picture"></div>
+<body data-root="">
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main">
+    <a class="brand" href="index.html">a1l4m</a>
+    <a href="labs/index.html">Labs</a>
+    <a href="research/index.html">Research</a>
+    <a href="https://a1l4m.medium.com" target="_blank" rel="noopener">Blog</a>
+    <button id="open-find" type="button" aria-label="Search labs and research"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><kbd>Ctrl K</kbd></button>
+</nav>
+<main id="main">
+<section class="hero">
+    <div class="wall" id="wall" aria-hidden="true"></div>
+    <div class="wrap">
+        <h1>Khaled <br>Allam</h1>
+        <p><b>DFIR Engineer.</b> I handle digital forensics and incident response for multiple clients in banking and the private sector, and design DFIR labs for Blue Team Labs, Hack The Box and CyberDefenders.</p>
+        <button class="ask" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span>Search <span data-lab-count>the</span> labs and research</span><kbd>Ctrl K</kbd></button>
     </div>
-
-    <h1>Khaled Allam</h1>
-    <h1 class="titleme" >Cyber Security Researcher</h1>
-    
-    <!-- Short Description -->
-    <p>
-        I am a dedicated and innovative Computer Engineer with a strong focus on cybersecurity, particularly in Digital Forensics and Incident Response (DFIR). With expertise in designing DFIR labs and developing Labs for top-tier platforms such as Blue Team Labs (BTL), Hack The Box (HTB), and CyberDefenders, I am committed to advancing my research skills and staying ahead of emerging threats. Holding certifications in TH-DFIR-SOC domains, I strive to contribute to the cybersecurity field through both research and active participation in pioneering projects and open source tools. My technical proficiency and problem-solving abilities drive my passion for enhancing cybersecurity defenses and promoting continuous learning.
-    </p>
-
-    <!-- Social Icons -->
-    <div class="social-icons">
-        <a href="https://a1l4m.medium.com/" target="_blank"><i class="fa fa-medium"></i></a>
-        <a href="mailto:khal3d.a1l4m@gmail.com" target="_blank"><i class="fa fa-envelope"></i></a>
-        <a href="https://www.linkedin.com/in/a1l4m" target="_blank"><i class="fa fa-linkedin"></i></a>
-        <a href="https://github.com/a1l4m" target="_blank"><i class="fa fa-github"></i></a>
+</section>
+<section class="band"><div class="wrap home2"><div><div class="head"><h2>Latest labs</h2><a class="more" href="labs/index.html">See all</a></div><div class="rows" id="latest"></div></div><div><div class="head"><h2>Research</h2><a class="more" href="research/index.html">See all</a></div><div class="posts" id="posts"></div></div></div></section>
+<section class="band"><div class="wrap">
+    <div class="head"><h2>About me</h2></div>
+    <div class="tiles">
+        <div class="tile me" role="img" aria-label="Khaled Allam"></div>
+        <div class="tile bio"><div><p>I am a Digital Forensics and Incident Response (DFIR) Engineer working on incident response, compromise assessments and forensic investigations. I take a case from evidence acquisition and preservation through artifact analysis, timeline reconstruction and root cause to the final report.</p>
+            <p>I also design realistic DFIR labs and adversary emulation scenarios for Hack The Box, Blue Team Labs and CyberDefenders, publish technical research and build open-source forensic tools, including <a href="https://github.com/a1l4m/Mac-Triage" target="_blank" rel="noopener">Mac Triage</a> for macOS acquisition.</p></div></div>
+        <a class="tile num" href="labs/index.html"><b data-lab-count></b><span>published labs</span></a>
+        <div class="tile slim"><h3>Published on</h3><ul class="bars" id="places"></ul></div>
+        <div class="tile full"><h3>Experience</h3><ul class="jobs">
+            <li><span>Jun 2026 to now</span><div><b>DFIR Engineer</b>, AlphaDS<p>Lead incident response and compromise assessments for enterprise customers, from forensic acquisition to the final report.</p></div></li>
+            <li><span>Jun 2025 to now</span><div><b>Defensive Content Engineer (IC2)</b>, Centri, formerly Security Blue Team<p>Simulate real-world attacks from threat intelligence and APT reports and turn them into hands-on investigation labs. Contribute to certification content and campaigns such as TOT and Frostbyte.</p></div></li>
+            <li><span>Jan 2024 to Jun 2025</span><div><b>Cyber Security Researcher</b>, Freelance<p>Designed DFIR labs and CTF challenges, including Trick or Threat 2024 and the 0xL4ugh CTF.</p></div></li>
+            <li><span>Oct 2024 to Mar 2025</span><div><b>DFIR Analyst</b>, Intrinsic Security<p>Supported compromise assessments and incident response, and wrote VQL queries and forensic reports.</p></div></li>
+            <li><span>Jul to Aug 2024</span><div><b>Cyber Security Intern</b>, Zinad IT<p>Web and network penetration testing, threat modeling and risk assessment.</p></div></li>
+            <li><span>Feb to Mar 2024</span><div><b>Intern Security Engineer</b>, CyberDefenders<p>Created DFIR labs and checked the quality of published ones.</p></div></li>
+        </ul></div>
+        <div class="tile wide"><h3>Certifications</h3><ul class="tags">
+            <li><a href="https://elearning.securityblue.team/home/certificate/540405296" target="_blank" rel="noopener">BTL2</a></li>
+            <li><a href="https://elearning.securityblue.team/home/certificate/811967708" target="_blank" rel="noopener">BTL1</a></li>
+            <li><a href="https://www.credly.com/badges/588bbf47-ef49-40bc-bdd1-fe9752cfe693" target="_blank" rel="noopener">CCD, Certified CyberDefender</a></li>
+            <li><a href="https://aspen.eccouncil.org/VerifyBadge?type=certification&amp;a=u5sxJhkPSlIihzNyEW2TtISv1Hv428z3/l051FQvCFo=" target="_blank" rel="noopener">ECIH, EC-Council Certified Incident Handler</a></li>
+            <li><a href="https://belkasoft.thinkific.com/certificates/nbixnz6hi2" target="_blank" rel="noopener">Android Forensics, Belkasoft</a></li>
+            <li><a href="https://belkasoft.thinkific.com/certificates/acvvwkb5o5" target="_blank" rel="noopener">Advanced Digital Forensics, Belkasoft</a></li>
+            <li><a href="https://www.credly.com/earner/earned/badge/68da7493-e121-470c-8891-7db81c5b9ad9" target="_blank" rel="noopener">AWS Cloud Foundations</a></li>
+        </ul><h3 class="next">Education</h3><p>Bachelor of Engineering, Computer and Control Systems, Mansoura University, 2019 to 2024.</p></div>
+        <div class="tile wide"><h3>CTF results</h3><ul class="wins">
+            <li><b>1st</b>ICMTC CTF 2024</li>
+            <li><b>1st</b>IEEE CTF 2024</li>
+            <li><b>1st</b>Nile University CTF 2024</li>
+            <li><b>1st</b>CyberTalents Scholarship CTF 2023, individual</li>
+            <li><b>2nd</b>CyShield CTF Finals 2024 and 2026</li>
+            <li><b>2nd</b>Zinad IT CTF Qualifiers 2024</li>
+            <li><b>3rd</b>NahamCon CTF 2024</li>
+            <li><b>3rd</b>CyShield CTF Finals 2023</li>
+            <li><b>3rd</b>IEEE CTF 2023</li>
+        </ul></div>
+        <div class="tile wide"><h3>What the labs cover</h3><ul class="bars" id="types"></ul></div>
+        <div class="tile wide"><h3>How hard they are</h3><ul class="bars" id="levels"></ul></div>
     </div>
-</div>
-
-
-<script src="https://stackpath.bootstrapcdn.com/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+</div></section>
+</main>
+<footer class="end"><div class="wrap">
+    <span>Khaled Allam</span>
+    <nav aria-label="Contact and profiles">
+        <a href="mailto:khal3d.a1lam@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/a1l4m" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/a1l4m" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://a1l4m.medium.com/" target="_blank" rel="noopener">Medium</a>
+    </nav>
+</div></footer>
+<dialog class="find" id="find" aria-label="Search"><input type="search" id="find-q" placeholder="Search labs and research" aria-label="Search labs and research" autocomplete="off"><ul></ul></dialog>
+<script src="labs/script.js"></script>
+<script src="labs/details.js"></script>
+<script src="research/research.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
